@@ -11,8 +11,8 @@ Subject Modern Computing and Python Programming
 📚 Assignment Overview,
 
 This repository contains three Python programming assignments designed to demonstrate fundamental Python concepts, including functions, loops, conditional statements, arithmetic operations, and modules. —————————————————————————————————-——————— 
-📌 List of Programs,
 
+📌 List of Programs,
 🧮 Simple Calculator – calculator.py
 🔢 Nested Loop Program – patterns.py
 📦 Python Module Program – mymath.py and main.py
@@ -22,7 +22,8 @@ This repository contains three Python programming assignments designed to demons
 🎯 Aim, 
 To develop a menu-driven Python calculator that performs basic arithmetic operations using separate user-defined functions.
 
-📝 Explanation, This program implements a simple calculator with five menu options: Addition, Subtraction, Multiplication, Division, and Exit. The user selects an operation by entering the corresponding number. The program then accepts two numerical inputs and performs the selected calculation. Separate functions are defined for each arithmetic operation:
+📝 Explanation, 
+This program implements a simple calculator with five menu options: Addition, Subtraction, Multiplication, Division, and Exit. The user selects an operation by entering the corresponding number. The program then accepts two numerical inputs and performs the selected calculation. Separate functions are defined for each arithmetic operation:
 
 add() – Performs addition of two numbers.
 subtract() – Performs subtraction of two numbers.
