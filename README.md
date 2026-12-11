@@ -37,7 +37,8 @@ while loop
 Arithmetic operators
 Division-by-zero handling
 
-✅ Conclusion Thus, the simple calculator program was successfully developed and executed using Python functions, conditional statements, and a menu-driven approach.
+✅ Conclusion 
+Thus, the simple calculator program was successfully developed and executed using Python functions, conditional statements, and a menu-driven approach.
 
 —————————————————————————————————-———————   
 🔢 Q2. Nested Loop Program (patterns.py)
@@ -45,10 +46,10 @@ Division-by-zero handling
 🎯 Aim,
 To develop a Python program using nested loops to display multiplication tables from 1 to 10 in a structured grid format.
 
-📝 Explanation A nested loop is a loop placed inside another loop. It allows repetitive operations to be performed efficiently. In this program, the outer for loop iterates from 1 to 10, while the inner for loop also iterates from 1 to 10. Both loops work together to calculate and display multiplication values in a grid format. The multiplication operator (*) is used to calculate the products of the loop variables. The print() statement with the end="" parameter displays values on the same line. An additional print() statement moves the output to the next line after each row is completed.
+📝 Explanation 
+A nested loop is a loop placed inside another loop. It allows repetitive operations to be performed efficiently. In this program, the outer for loop iterates from 1 to 10, while the inner for loop also iterates from 1 to 10. Both loops work together to calculate and display multiplication values in a grid format. The multiplication operator (*) is used to calculate the products of the loop variables. The print() statement with the end="" parameter displays values on the same line. An additional print() statement moves the output to the next line after each row is completed.
 
 💡Concepts Used,
-
 Nested loops
 for loop
 range() function
@@ -56,7 +57,8 @@ Multiplication operator (*)
 print() function
 end="" parameter for formatted output
 
-✅ Conclusion Thus, the nested-loop program was successfully developed and executed to display multiplication tables from 1 to 10 in a neat and organized grid format.   —————————————————————————————————-———————   
+✅ Conclusion 
+Thus, the nested-loop program was successfully developed and executed to display multiplication tables from 1 to 10 in a neat and organized grid format.   —————————————————————————————————-———————   
 📦 Q3. Python Module Program (mymath.py and main.py)
 
 🎯 Aim,
@@ -87,7 +89,8 @@ User input and output
 Conditional statements
 Modular programming
 
-✅ Conclusion Thus, the Python module program was successfully developed and executed using two separate files, mymath.py and main.py. It demonstrates how functions can be organized into modules and reused in other Python programs through the import statement.   —————————————————————————————————-———————   
+✅ Conclusion 
+Thus, the Python module program was successfully developed and executed using two separate files, mymath.py and main.py. It demonstrates how functions can be organized into modules and reused in other Python programs through the import statement.   —————————————————————————————————-———————   
 
 🏁 Overall Conclusion 
 All three Python programming assignments were successfully developed and completed. These programs provided practical experience with fundamental Python programming concepts, including functions, arithmetic operations, loops, nested loops, conditional statements, modules, and code reusability. Through these exercises, the basic principles of structured and modular programming were understood and implemented effectively.
